@@ -1,0 +1,54 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "applicationName": {
+      "value": "librechat-secure"
+    },
+    "location": {
+      "value": "westeurope"
+    },
+    "resourcePrefix": {
+      "value": "lc"
+    },
+    "librechatImageTag": {
+      "value": "latest"
+    },
+    "tenantId": {
+      "value": "<TENANT_ID>"
+    },
+    "clientId": {
+      "value": "<CLIENT_ID>"
+    },
+    "clientSecret": {
+      "value": "<CLIENT_SECRET>"
+    },
+    "allowedUsersAndGroups": {
+      "value": []
+    },
+    "allowPublicAccess": {
+      "value": false
+    },
+    "deployAzureOpenAI": {
+      "value": true
+    },
+    "openAIModelName": {
+      "value": "gpt-5-mini"
+    },
+    "openAIDeploymentName": {
+      "value": "gpt-5-mini"
+    },
+    "openAIModelVersion": {
+      "value": "2025-08-07"
+    },
+    "openAIAPIVersion": {
+      "value": "2024-12-01-preview"
+    },
+    "openAIModelZone": {
+      "value": "DataZoneStandard"
+    },
+    "openAIModelCapacity": {
+      "value": 1
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "PROVIDER_NAME": "Azure AD",
+  "CLIENT_ID": "YOUR_CLIENT_ID_HERE",
+  "CLIENT_SECRET": "YOUR_CLIENT_SECRET_HERE",
+  "ISSUER": "https://login.microsoftonline.com/YOUR_TENANT_ID/v2.0",
+  "AUTHORIZATION_URL": "https://login.microsoftonline.com/YOUR_TENANT_ID/oauth2/v2.0/authorize",
+  "TOKEN_URL": "https://login.microsoftonline.com/YOUR_TENANT_ID/oauth2/v2.0/token",
+  "USERINFO_URL": "https://graph.microsoft.com/oidc/userinfo",
+  "SCOPES": "openid profile email",
+  "USERNAME_CLAIM": "preferred_username",
+  "EMAIL_CLAIM": "email"
+}
+
+

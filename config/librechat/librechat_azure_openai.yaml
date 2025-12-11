@@ -1,0 +1,10 @@
+azureOpenAI:
+    plugins: true
+    groups:
+      - group: "Azure"
+        instanceName: __AZURE_OPENAI_INSTANCE_NAME__
+        apiKey: "__AZURE_OPENAI_API_KEY__"
+        version: "__AZURE_OPENAI_API_VERSION__"
+        deploymentName: "__AZURE_OPENAI_DEPLOYMENT_NAME__"
+        models:
+          __AZURE_OPENAI_MODEL__: true

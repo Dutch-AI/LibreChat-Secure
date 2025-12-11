@@ -1,0 +1,44 @@
+# Secrets en gevoelige configuratie
+config/secrets/*
+!config/secrets/.gitkeep
+*.env.local
+*.key
+*.pem
+
+# Azure credentials
+.azure/
+
+# Terraform/Bicep state (als gebruikt)
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Bicep parameters
+bicep/main/parameters.json
+
+# LibreChat config files (may contain sensitive domain info)
+config/librechat/librechat.yaml
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (voor eventuele scripts)
+node_modules/
+
+# Backup files
+*.bak
+*.backup
+
+
